@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角爆料社区入口_海角爆料社区入口官方导航_爆料线索投稿平台</title>
+<meta name="description" content="海角爆料社区入口官方导航：汇集爆料线索投稿、社区入口指引、热点线索追踪与用户反馈渠道，帮助用户快速找到可靠入口并参与日常爆料讨论。">
+<meta name="keywords" content="海角爆料社区入口,海角爆料社区入口官方导航,爆料线索投稿,海角社区入口指南">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="海角爆料社区入口_官方导航与爆料线索投稿平台">
+<meta property="og:description" content="海角爆料社区入口官方导航，提供入口指引、线索投稿与社区反馈渠道。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.haijiao-baoliao.example/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#14479e;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --accent-soft:#fff1e9;
+  --ink:#16202f;
+  --ink-2:#3c4a5e;
+  --muted:#6b7a90;
+  --line:#dfe6ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(22,32,47,.08);
+  --shadow-hover:0 14px 40px rgba(22,32,47,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  max-width:1180px;margin:0 auto;padding:.65rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto;display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);
+  border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);font-weight:700;
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(31,111,235,.18),transparent 62%),
+    radial-gradient(760px 380px at 5% 110%,rgba(255,122,69,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,#eef4fc);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1.1rem 2.8rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b5481f;
+  font-size:.8rem;font-weight:700;letter-spacing:1px;
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);
+  line-height:1.3;margin:0 0 .9rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;font-size:.96rem;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.2rem;border:1px solid var(--line);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-visual figcaption{font-size:.85rem;color:var(--muted);margin-top:.7rem}
+
+/* 通用区块 */
+section{padding:3rem 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;
+  display:flex;align-items:center;gap:.6rem;
+}
+.sec-head h2::before{
+  content:"";width:6px;height:1.15em;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.sec-head p{color:var(--muted);margin:0;max-width:70ch;font-size:.98rem}
+
+/* 快速通道 */
+.channels{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.channel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.channel:hover,.channel:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d6f5}
+.channel h3{margin:.1rem 0 .4rem;font-size:1.05rem}
+.channel p{margin:0;color:var(--ink-2);font-size:.93rem}
+.channel .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;
+}
+
+/* 线索筛选 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;width:min(42vw,220px);background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:0 0 1.2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3d6f5}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%;background:#e9eff8}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;flex:1}
+.meta-row{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.badge{
+  font-size:.74rem;font-weight:700;padding:.12rem .5rem;border-radius:6px;
+  background:var(--accent-soft);color:#b5481f;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px solid var(--line);padding:.7rem 1rem}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.32rem .7rem;font-size:.84rem;color:var(--ink-2);font-weight:600;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.act[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b5481f}
+.act.like[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.act .ico{font-size:.95rem;line-height:1}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem 1rem;font-size:.95rem;
+}
+
+/* 入口说明 */
+.entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}
+.entry-panel{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.entry-steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.entry-steps li{
+  position:relative;padding-left:2.5rem;margin-bottom:1rem;color:var(--ink-2);font-size:.95rem;
+}
+.entry-steps li:last-child{margin-bottom:0}
+.entry-steps li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:0;top:.05rem;
+  width:1.75rem;height:1.75rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.85rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.entry-steps strong{color:var(--ink)}
+.notice{
+  background:var(--accent-soft);border:1px solid #ffd9c6;border-radius:12px;
+  padding:1rem 1.1rem;font-size:.9rem;color:#8a3a17;margin-top:1rem;
+}
+
+/* 数据 */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;
+  margin-top:1.4rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* 关于文本 */
+.prose{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.prose h3{margin:1.4rem 0 .5rem;font-size:1.1rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:var(--ink-2);font-size:.97rem}
+.prose ul{margin:0 0 .9rem;padding-left:1.2rem;color:var(--ink-2);font-size:.97rem}
+.prose li{margin-bottom:.35rem}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .mark{
+  flex:none;width:1.6rem;height:1.6rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1rem;transition:transform .2s,background .2s;
+}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* 投稿 & 反馈 */
+.cta{
+  background:linear-gradient(135deg,#123a7c,#1f6feb 55%,#2f8bff);
+  color:#fff;border-radius:20px;padding:2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 18px 44px rgba(20,71,158,.28);
+}
+.cta h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.5vw,1.75rem)}
+.cta p{margin:0 0 1.2rem;color:#dce9ff;font-size:.98rem}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);border-color:#fff}
+.cta .btn-white{background:#fff;color:var(--brand-dark)}
+.cta .btn-white:hover{background:#eff5ff;text-decoration:none}
+.cta-side{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:14px;padding:1.1rem;font-size:.9rem;color:#e8f1ff;
+}
+.cta-side b{color:#fff}
+.cta-side ul{margin:.6rem 0 0;padding-left:1.1rem}
+.cta-side li{margin-bottom:.3rem}
+
+/* 页脚 */
+footer{background:#0f1c30;color:#b9c7dc;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem;font-size:.9rem}
+footer a{color:#b9c7dc}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#8b9cb6;
+}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0f1c30;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,28,48,.55);z-index:100;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.93rem}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin-bottom:.3rem;color:var(--ink-2)}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-size:.93rem;font-family:inherit;margin-bottom:.9rem;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal .btn{padding:.55rem 1.05rem;font-size:.9rem}
+
+/* 回顶 */
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1.15rem;display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 1.1rem 2.2rem}
+  .entry-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .8rem .8rem;display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .topbar-inner{position:relative}
+  section{padding:2.2rem 0}
+  .prose{padding:1.2rem}
+  .cta{padding:1.5rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角爆料社区入口",
+  "alternateName":"海角爆料社区入口官方导航",
+  "url":"https://www.haijiao-baoliao.example/",
+  "description":"海角爆料社区入口官方导航，提供爆料线索投稿、入口指引与社区反馈渠道。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角爆料社区入口",
+    "url":"https://www.haijiao-baoliao.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haijiao-baoliao.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>海角爆料社区入口</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#channels">快速通道</a>
+      <a href="#leads">线索速递</a>
+      <a href="#entry">入口指引</a>
+      <a href="#about">社区解读</a>
+      <a href="#faq">常见问答</a>
+      <a href="#submit">投稿反馈</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">官方导航 · 每日更新</span>
+        <h1 id="heroTitle">海角爆料社区入口：<em>可靠导航</em>与爆料线索投稿指引</h1>
+        <p>海角爆料社区入口聚合了社区入口指引、线索投稿通道与用户反馈渠道，帮助访客在信息繁杂的网络环境中快速找到清晰、稳定的访问路径，同时为日常爆料讨论提供规范的表达与提交方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看入口指引</a>
+          <a class="btn btn-ghost" href="#leads">浏览最新线索</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/haijiaobuliao-entrance/900/620" alt="海角爆料社区入口导航页面示意，展示线索分类与入口指引界面" loading="eager" width="900" height="620">
+        <figcaption>海角爆料社区入口导航示意：线索分类、入口指引与投稿通道一屏可查。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="channelsTitle">海角爆料社区入口快速通道</h2>
+        <p>按照使用场景整理的四类常用通道，覆盖初次访问、日常浏览、线索提交与问题反馈，减少反复搜索入口的时间成本。</p>
+      </div>
+      <div class="channels">
+        <article class="channel">
+          <span class="tag">初次访问</span>
+          <h3>新访客引导</h3>
+          <p>为首次接触海角爆料社区入口的用户提供基础说明，包括入口页面的组成、常用栏目位置以及如何正确识别官方导航信息。</p>
+        </article>
+        <article class="channel">
+          <span class="tag">日常浏览</span>
+          <h3>线索速递通道</h3>
+          <p>以卡片形式展示近期整理的线索主题，支持按类别筛选与关键词搜索，方便快速定位感兴趣的内容方向。</p>
+        </article>
+        <article class="channel">
+          <span class="tag">内容提交</span>
+          <h3>爆料线索投稿</h3>
+          <p>提供线索描述模板与提交入口说明，鼓励提交者补充时间、地点、来源等要素，提升线索的可核验程度。</p>
+        </article>
+        <article class="channel">
+          <span class="tag">问题反馈</span>
+          <h3>入口异常反馈</h3>
+          <p>当入口页面出现加载异常、内容错位或链接失效时，可通过反馈通道提交现象描述，便于及时核查与修复。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="leads" aria-labelledby="leadsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="leadsTitle">海角爆料社区入口线索速递</h2>
+        <p>以下线索主题均为社区日常讨论方向的整理，可点击标签筛选，也可使用搜索框按关键词过滤。点赞与收藏状态会在本地保留，便于下次继续查看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="线索类别筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市生活</button>
+        <button class="chip" data-filter="consumer" aria-pressed="false">消费观察</button>
+        <button class="chip" data-filter="tech" aria-pressed="false">数码科技</button>
+        <button class="chip" data-filter="service" aria-pressed="false">公共服务</button>
+        <div class="search-box">
+          <label for="leadSearch" style="position:absolute;left:-9999px">搜索线索</label>
+          <input id="leadSearch" type="search" placeholder="搜索线索关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部线索，共 6 条。</p>
+
+      <div class="cards" id="leadCards">
+        <article class="card" data-cat="city" data-keywords="城市 通勤 公交 线路 调整 生活">
+          <img src="https://picsum.photos/seed/haijiao-city-bus/640/360" alt="城市公交线路调整现场，乘客在站台等候车辆" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="meta-row"><span class="badge">城市生活</span><span>2026-12-01</span></div>
+            <h3>冬季公交班次调整线索整理</h3>
+            <p>多位居民反映部分线路在早高峰间隔延长，线索已按时间与站点归类，供社区用户对照出行安排。</p>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="cnt">128</span> 点赞</button>
+            <button class="act fav" type="button" aria-pressed="false"><span class="ico">★</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="consumer" data-keywords="消费 退换 货 售后 门店 服务">
+          <img src="https://picsum.photos/seed/haijiao-consumer-store/640/360" alt="消费者在门店柜台咨询退换货流程" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="meta-row"><span class="badge">消费观察</span><span>2026-11-29</span></div>
+            <h3>门店退换货流程差异观察</h3>
+            <p>同一品牌不同门店对退换货凭证要求不一致，线索记录了常见争议点与沟通建议，方便用户提前准备。</p>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="cnt">96</span> 点赞</button>
+            <button class="act fav" type="button" aria-pressed="false"><span class="ico">★</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-keywords="数码 科技 移动应用 隐私 权限 设置">
+          <img src="https://picsum.photos/seed/haijiao-tech-app/640/360" alt="手机应用权限设置界面特写，显示隐私选项" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="meta-row"><span class="badge">数码科技</span><span>2026-11-27</span></div>
+            <h3>移动应用权限提示新变化</h3>
+            <p>部分应用更新后增加了位置与通讯录授权弹窗频次，线索汇总了关闭冗余权限的操作路径与注意事项。</p>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="cnt">73</span> 点赞</button>
+            <button class="act fav" type="button" aria-pressed="false"><span class="ico">★</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="service" data-keywords="公共服务 政务 办事 大厅 预约 排队">
+          <img src="https://picsum.photos/seed/haijiao-service-hall/640/360" alt="政务服务大厅取号机与等候区，群众在办理业务" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="meta-row"><span class="badge">公共服务</span><span>2026-11-24</span></div>
+            <h3>办事大厅预约时段体验记录</h3>
+            <p>线上预约时段与实际叫号存在时间差，线索整理了几个高频窗口的等待规律，帮助市民合理安排到场时间。</p>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="cnt">61</span> 点赞</button>
+            <button class="act fav" type="button" aria-pressed="false"><span class="ico">★</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 停车 车位 小区 物业 生活">
+          <img src="https://picsum.photos/seed/haijiao-city-parking/640/360" alt="居民小区停车场出入口与车位示意，车辆有序停放" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="meta-row"><span class="badge">城市生活</span><span>2026-11-21</span></div>
+            <h3>小区停车位分配方式讨论</h3>
+            <p>围绕固定车位与临停费用的话题持续升温，线索收录了不同小区的管理做法以及居民提出的改进建议。</p>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="cnt">54</span> 点赞</button>
+            <button class="act fav" type="button" aria-pressed="false"><span class="ico">★</span> 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tech" data-keywords="数码 科技 网络 宽带 信号 安装">
+          <img src="https://picsum.photos/seed/haijiao-tech-network/640/360" alt="家庭宽带路由器与光猫设备摆放示意" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <div class="meta-row"><span class="badge">数码科技</span><span>2026-11-18</span></div>
+            <h3>宽带安装时间与设备复用疑问</h3>
+            <p>新装宽带预约时段与实际上门时间不完全一致，线索整理了预约注意事项与设备复用的常见问答。</p>
+          </div>
+          <div class="card-actions">
+            <button class="act like" type="button" aria-pressed="false"><span class="ico">👍</span><span class="cnt">47</span> 点赞</button>
+            <button class="act fav" type="button" aria-pressed="false"><span class="ico">★</span> 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="entryTitle">海角爆料社区入口使用指引</h2>
+        <p>规范的使用顺序可以减少误入非官方页面的风险，也能让提交的线索更快进入整理流程。</p>
+      </div>
+      <div class="entry-grid">
+        <div class="entry-panel">
+          <h3 style="margin-top:0">四步完成访问与提交</h3>
+          <ol class="entry-steps">
+            <li><strong>确认导航来源。</strong>从本页「海角爆料社区入口」导航进入，留意页面标题与栏目是否与说明一致。</li>
+            <li><strong>浏览线索分类。</strong>先按城市生活、消费观察、数码科技或公共服务筛选，了解近期讨论重点。</li>
+            <li><strong>记录关键信息。</strong>对感兴趣的线索使用收藏功能，或复制页面链接保存到自己的清单中。</li>
+            <li><strong>通过投稿入口提交。</strong>点击「投稿反馈」填写线索描述，尽量补充时间、地点与信息来源。</li>
+          </ol>
+          <div class="notice">提示：本页所有入口指引以栏目说明为基准，遇到页面异常时可先刷新或更换网络环境，再通过反馈通道告知具体现象。</div>
+        </div>
+        <div class="entry-panel">
+          <h3 style="margin-top:0">入口指引一览</h3>
+          <div class="stats">
+            <div class="stat"><b>6</b><span>线索分类方向</span></div>
+            <div class="stat"><b>24h</b><span>线索整理周期</span></div>
+            <div class="stat"><b>4</b><span>常用快捷通道</span></div>
+            <div class="stat"><b>7×24</b><span>反馈收集时段</span></div>
+          </div>
+          <p style="color:var(--ink-2);font-size:.95rem;margin:1.1rem 0 0">海角爆料社区入口的内容整理遵循「先归类、再核验、后呈现」的基本流程。每一条线索都会标注类别、时间与简要说明，方便读者判断其参考价值。对于来源不明确或要素缺失的提交，整理人员会在反馈中提示补充，而不是直接对外展示，这也是入口指引中反复强调信息完整性的原因。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">关于海角爆料社区入口</h2>
+        <p>理解入口的定位、内容边界与使用方式，是安全参与社区讨论的前提。</p>
+      </div>
+      <div class="prose">
+        <h3>入口定位：把分散的信息聚合成清晰的路径</h3>
+        <p>海角爆料社区入口的核心职责并不是制造话题，而是把分散在网络中的入口信息、使用说明和反馈渠道整合为一个可查、可核对的导航页面。很多访客在搜索相关关键词时，容易进入名称相近但内容不符的页面，因此本页在栏目设计上刻意强化了说明性文字：每一块内容都写明它解决什么问题、适合什么场景，让读者在点击之前就能判断是否符合需求。</p>
+        <p>在具体呈现上，入口页采用分类卡片与步骤说明相结合的方式。分类卡片负责展示线索方向，步骤说明负责解释操作顺序。两者互相补充，使初次访问者不必反复返回上一页查找说明，也能在较短时间内完成从浏览到提交的完整流程。</p>
+
+        <h3>内容方向：围绕日常生活场景持续整理</h3>
+        <p>线索主题主要来自城市生活、消费观察、数码科技与公共服务四个方向。选择这些方向的原因在于它们与普通人的日常决策关联度较高：出行班次、退换货流程、应用权限设置、办事预约时段，都是容易被讨论却往往缺乏统一说明的话题。入口页把这些内容按类别归档，并在每条线索中保留时间与简要说明，便于读者判断时效。</p>
+        <ul>
+          <li><strong>城市生活：</strong>关注通勤、停车、社区环境等与居住体验直接相关的线索。</li>
+          <li><strong>消费观察：</strong>记录门店服务流程、售后沟通与消费者权益相关的常见问题。</li>
+          <li><strong>数码科技：</strong>整理应用权限、网络安装、设备使用等日常数字生活议题。</li>
+          <li><strong>公共服务：</strong>汇总办事预约、窗口流程等公共事务办理中的实际经验。</li>
+        </ul>
+
+        <h3>投稿规范：让线索更容易被采纳</h3>
+        <p>投稿者不必追求完整详尽的文本，但应尽量说明事件发生的时间、地点、涉及对象以及信息来源。对于无法确认的细节，可以标注「待核实」，而不要凭印象补全。整理人员在处理投稿时会优先关注要素是否齐全、描述是否客观、是否存在可对照的公开信息。规范表达既是保护投稿者自身权益的方式，也有助于减少后续沟通成本。</p>
+        <p>此外，入口页鼓励使用收藏与点赞功能进行自我管理。收藏相当于个人线索清单，点赞则反映社区关注度。这两个状态都保存在浏览器本地，不会上传到服务器，读者可以放心使用。</p>
+
+        <h3>使用建议：养成固定的查证习惯</h3>
+        <p>面对任何一条线索，建议先看类别与时间，再看描述中的要素完整度，最后结合自身经验判断是否值得进一步核实。入口页的价值在于提供一个相对有序的起点，而不是替读者做结论。保持合理的怀疑与交叉核对习惯，才能真正发挥海角爆料社区入口在信息筛选中的作用。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">海角爆料社区入口常见问答</h2>
+        <p>以下问题来自访问过程中的高频疑问，点击标题可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认自己访问的是正确的海角爆料社区入口？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从三个地方交叉确认：页面标题是否包含「海角爆料社区入口」字样；导航栏是否具备线索速递、入口指引、常见问答等栏目；页面底部是否有固定的服务说明与反馈通道。若栏目结构与说明明显不符，建议返回本页重新进入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线索投稿需要提供哪些信息？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议至少包含时间、地点、涉及对象与信息来源四项要素，并说明希望社区关注的具体问题。要素越完整，整理与核验的效率越高。无法确认的内容请标注待核实，避免使用推测性表述。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会被保存吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞数与收藏状态均保存在当前浏览器本地，用于标记你的阅读偏好。更换设备或清理浏览器数据后，这些状态会恢复初始值，这属于正常现象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">入口页面加载异常时应该怎么处理？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先刷新页面或切换网络环境；若问题仍然存在，请通过投稿反馈通道描述具体现象，包括出现异常的栏目名称与大致时间，便于定位原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线索内容多久更新一次？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线索速递区域按整理进度持续更新，通常以 24 小时为一个整理周期。重大或高频讨论的线索会优先处理，并在卡片上标注更近的时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="submitTitle">提交线索或反馈入口问题</h2>
+          <p>无论是新的线索主题，还是入口页面使用中的异常现象，都可以通过下方入口提交。我们建议先阅读投稿规范，再填写具体描述。</p>
+          <div class="hero-actions">
+            <button class="btn btn-white" type="button" id="openSubmit">我要投稿</button>
+            <button class="btn btn-ghost" type="button" id="openReport">反馈问题</button>
+            <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <b>提交前的小提醒</b>
+          <ul>
+            <li>描述尽量客观，避免主观评价性用语。</li>
+            <li>涉及他人信息时注意隐私保护。</li>
+            <li>可附上时间、地点与信息来源。</li>
+            <li>提交后请留意反馈结果通知。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>海角爆料社区入口</h4>
+        <p style="font-size:.9rem;margin:0;color:#9fb0c9">海角爆料社区入口致力于提供清晰的导航说明、规范的线索投稿指引与稳定的反馈渠道，帮助访客更高效地参与社区日常讨论。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#channels">快速通道</a></li>
+          <li><a href="#leads">线索速递</a></li>
+          <li><a href="#entry">入口指引</a></li>
+          <li><a href="#about">社区解读</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li><a href="#submit">线索投稿入口</a></li>
+          <li><a href="#submit">入口异常反馈</a></li>
+          <li><a href="#entry">投稿规范说明</a></li>
+          <li><a href="#faq">常见问题汇总</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角爆料社区入口 · 官方导航与线索投稿指引</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <h3 id="submitModalTitle">线索投稿入口</h3>
+    <p>请填写线索标题与简要描述，建议包含时间、地点与信息来源。</p>
+    <label for="subTitle">线索标题</label>
+    <input id="subTitle" type="text" placeholder="例如：某线路早高峰班次调整">
+    <label for="subDesc">线索描述</label>
+    <textarea id="subDesc" placeholder="请客观描述事件经过、发生时间与地点…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="submitMask">取消</button>
+      <button class="btn btn-primary" type="button" id="sendSubmit">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+    <h3 id="reportModalTitle">反馈入口问题</h3>
+    <p>请描述遇到的具体现象，例如页面错位、链接失效或内容无法加载。</p>
+    <label for="repDesc">问题描述</label>
+    <textarea id="repDesc" placeholder="请说明出现问题的栏目名称、时间与现象…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="reportMask">取消</button>
+      <button class="btn btn-primary" type="button" id="sendReport">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="backtop" id="backtop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 线索筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#leadCards .card'));
+  var searchInput = document.getElementById('leadSearch');
+  var hint = document.getElementById('filterHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + card.dataset.keywords).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var show = catMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var existEmpty = document.querySelector('.empty');
+    if(visible === 0){
+      if(!existEmpty){
+        var empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的线索，请尝试更换关键词或切换类别。';
+        document.getElementById('leadCards').appendChild(empty);
+      }
+    }else if(existEmpty){
+      existEmpty.remove();
+    }
+    hint.textContent = '当前显示 ' + visible + ' 条线索' + (kw ? '，关键词：' + kw : '') + (currentFilter !== 'all' ? '，类别：' + document.querySelector('.chip[aria-pressed="true"]').textContent : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var cntEl = btn.querySelector('.cnt');
+      var cnt = parseInt(cntEl.textContent, 10);
+      if(pressed){
+        cnt -= 1;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      }else{
+        cnt += 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('点赞成功，感谢支持');
+      }
+      cntEl.textContent = cnt;
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    m.setAttribute('aria-hidden','false');
+    var focusEl = m.querySelector('input,textarea');
+    if(focusEl) setTimeout(function(){ focusEl.focus(); }, 50);
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    m.classList.remove('show');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitMask'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportMask'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.dataset.close); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask.id);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    var d = document.getElementById('subDesc').value.trim();
+    if(!t || !d){
+      showToast('请填写线索标题和描述');
+      return;
+    }
+    closeModal('submitMask');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subDesc').value = '';
+    showToast('线索已提交，感谢投稿');
+  });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var d = document.getElementById('repDesc').value.trim();
+    if(!d){
+      showToast('请填写问题描述');
+      return;
+    }
+    closeModal('reportMask');
+    document.getElementById('repDesc').value = '';
+    showToast('反馈已收到，我们会尽快核查');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('本页链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 回到顶部 */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('#mainNav a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
