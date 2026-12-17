@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老阿姨老太奶奶csgo_银发开黑战队_硬核狙击教学</title>
+<meta name="description" content="老阿姨老太奶奶csgo是一支银发战术开黑战队，提供硬核狙击教学、段位陪练、社区赛事与装备心得，专注让每位老年玩家也能开心上分。">
+<meta name="keywords" content="老阿姨老太奶奶csgo,银发开黑战队,硬核狙击教学,老年电竞">
+<link rel="canonical" href="https://laoayi-csgo.example.com/">
+<meta property="og:title" content="老阿姨老太奶奶csgo_银发开黑战队_硬核狙击教学">
+<meta property="og:description" content="银发战术开黑战队老阿姨老太奶奶csgo，专注硬核狙击教学与段位陪练，欢迎每一位热爱CS的老年玩家。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1b5e5a;
+  --brand-2:#2e8b7f;
+  --accent:#e08a3c;
+  --accent-soft:#f6e2cd;
+  --ink:#14211f;
+  --ink-2:#3a4a47;
+  --paper:#f2f6f5;
+  --card:#ffffff;
+  --line:#d5e2df;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,33,31,.10);
+  --wrap:min(1180px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.4vw,2.05rem)}
+h3{font-size:1.15rem}
+.wrap{width:var(--wrap);margin-inline:auto}
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand-2);background:#e3f0ee;padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.lead{color:var(--ink-2);max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,246,245,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.06rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.nav-links{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav-links a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#dcece9;color:var(--brand);text-decoration:none}
+.nav-links a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#1b5e5a 0%,#24736b 45%,#2e8b7f 100%);
+  color:#f4fbfa;padding:clamp(2.6rem,6vw,5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,138,60,.22),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);letter-spacing:.01em}
+.hero p{color:#d7ece9}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.35);border-radius:999px;
+  padding:.22rem .8rem;font-size:.84rem;color:#eaf6f4;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.35rem;font-weight:600;
+  cursor:pointer;border:0;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#231304}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,60,.35)}
+.btn-primary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 18px 48px rgba(0,0,0,.28);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* stat strip */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;margin-top:-2.2rem;position:relative;z-index:2;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(20,33,31,.15);border-color:#b7d5d0}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.card .num{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.1em}
+
+.media-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.media-card img{aspect-ratio:16/10;object-fit:cover}
+.media-body{padding:1.15rem 1.25rem 1.35rem}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem}
+.tag{
+  font-size:.76rem;color:var(--brand);background:#e3f0ee;border-radius:999px;padding:.12rem .65rem;
+  border:1px solid #cfe4e1;
+}
+
+/* filter / search */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-input{
+  flex:1 1 260px;min-width:200px;padding:.68rem .95rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);
+}
+.search-input:focus{outline:3px solid #cfe4e1;border-color:var(--brand-2)}
+.filter-btn{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font:inherit;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-state{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-2);text-align:center;background:#fff;
+}
+.empty-state.show{display:block}
+
+/* like / fav / share */
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font:inherit;font-size:.83rem;
+  padding:.36rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.active{background:#fdeede;border-color:var(--accent);color:#9a5416}
+
+/* timeline */
+.timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.84rem;top:.55rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--accent);border:2px solid var(--paper);
+}
+.timeline strong{color:var(--brand)}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .ico{color:var(--accent);transition:transform .2s}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a.open{max-height:520px;padding-bottom:1.1rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#1b5e5a,#2e8b7f);color:#eef8f7;border-radius:var(--radius);
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;position:relative;overflow:hidden;
+}
+.cta h2{color:#fff}
+.cta p{color:#d3e9e6;max-width:60ch;margin:0 auto 1.4rem}
+
+/* footer */
+.site-footer{background:#12211f;color:#bfd3d0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#bfd3d0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #23332f;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fa5a1}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,22,20,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1.1rem;border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.6rem 1.2rem;font:inherit;cursor:pointer;
+}
+.modal-close:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;flex-direction:column;align-items:stretch;gap:.15rem;
+    width:100%;padding:.6rem 0 .2rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.2rem}
+  .card-actions .mini-btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>老阿姨老太奶奶csgo</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">战队简介</a></li>
+        <li><a href="#style">打法风格</a></li>
+        <li><a href="#coach">硬核教学</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#gear">装备心得</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">银发战术开黑战队</span>
+        <h1>老阿姨老太奶奶csgo：把准星交给时间，把上分交给默契</h1>
+        <p>老阿姨老太奶奶csgo是一支由平均年龄五十六岁的玩家组成的银发战队。我们不追热点，不喊口号，只认真研究每一个投掷轨迹、每一次静步换枪。这里既有稳定输出的老阿姨，也有开局就架好枪的奶奶，更有把地图拆成坐标点来背的老太。年龄只是记录，枪法靠的是练习。</p>
+        <div class="hero-tags">
+          <span>硬核狙击教学</span>
+          <span>银发开黑战队</span>
+          <span>老年电竞陪练</span>
+          <span>段位稳步提升</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#coach">查看教学课程</a>
+          <a class="btn btn-ghost" href="#join">预约试听开黑</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="银发战队成员在电脑前进行CS战术复盘与训练">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="战队核心数据">
+      <div class="stat"><strong>428</strong><span>在册银发队员</span></div>
+      <div class="stat"><strong>56</strong><span>平均年龄（岁）</span></div>
+      <div class="stat"><strong>1,240</strong><span>累计开黑场次</span></div>
+      <div class="stat"><strong>93%</strong><span>学员留队率</span></div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <span class="eyebrow">战队简介</span>
+      <h2>一群把CS当成晚年爱好的银发玩家</h2>
+      <p class="lead">老阿姨老太奶奶csgo的起点很朴素：几位退休后才发现射击游戏乐趣的朋友，在社区语音里凑齐了五个人。后来队伍越滚越大，有人擅长指挥，有人负责补枪，有人只打狙，硬是把一支娱乐队练成了配合稳定的银发开黑战队。我们相信，手速会随着岁月变化，但判断、耐心与团队信任是可以养成的。</p>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>慢节奏不等于慢半拍</h3>
+          <p>战队训练强调先看信息再开枪，用听声辨位与交叉火力替代盲目冲锋，让银发玩家在更舒展的节奏里保持高命中。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>一人一套训练处方</h3>
+          <p>根据反应速度、视野习惯与握鼠姿势，为每位队员定制瞄准与身法练习，避免千篇一律的机械刷图。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>把沟通做到清晰</h3>
+          <p>统一报点用词，约定简洁的回合口令，让每次开黑都能高效传达位置与意图，减少误会带来的无谓损失。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="wrap">
+      <span class="eyebrow">打法风格</span>
+      <h2>老阿姨老太奶奶csgo的三种打法路线</h2>
+      <p class="lead">银发玩家并不适合照搬年轻队伍的打法。我们提炼出三条适合不同成员的路线，每条路线都对应明确的训练重点与开黑分工，让硬核狙击教学真正落到实战里。</p>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="media-card card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="队员进行狙击镜定位与点位记忆训练">
+          <div class="media-body">
+            <div class="tag-row"><span class="tag">主狙位</span><span class="tag">点位记忆</span></div>
+            <h3>老太的定点狙击路线</h3>
+            <p>先守住一条枪线，再逐步扩展到两个角度。用大量重复的单点练习换取稳定出手，狙击镜开合节奏比开镜速度更重要。</p>
+          </div>
+        </article>
+        <article class="media-card card">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="银发玩家在战术白板前讨论进攻路线">
+          <div class="media-body">
+            <div class="tag-row"><span class="tag">指挥位</span><span class="tag">道具配合</span></div>
+            <h3>奶奶的烟闪协同路线</h3>
+            <p>以道具压缩对方活动空间，靠烟雾与闪光制造安全下包窗口。指挥需要清晰交代每一颗道具的落点与时机。</p>
+          </div>
+        </article>
+        <article class="media-card card">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=80" alt="队员在键盘与鼠标前练习近距离压枪">
+          <div class="media-body">
+            <div class="tag-row"><span class="tag">补枪位</span><span class="tag">近距离爆发</span></div>
+            <h3>老阿姨的补枪支援路线</h3>
+            <p>紧跟队友身后两步，负责收掉残血与争夺关键通道。补枪位的价值不在于击杀数，而在于让正面队友敢于开枪。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="coach">
+    <div class="wrap">
+      <span class="eyebrow">硬核教学</span>
+      <h2>硬核狙击教学与段位陪练课程</h2>
+      <p class="lead">页面下方可以按训练方向筛选课程卡片，也可以直接输入关键词搜索。所有课程均由老阿姨老太奶奶csgo的资深队员主讲，支持一对一带练与五人开黑复盘。</p>
+      <div class="toolbar" role="search">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索课程</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="输入关键词，例如：狙击、道具、身法、复盘" autocomplete="off">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="aim" aria-pressed="false">枪法</button>
+        <button class="filter-btn" data-filter="tactic" aria-pressed="false">战术</button>
+        <button class="filter-btn" data-filter="mental" aria-pressed="false">心态</button>
+      </div>
+      <p class="empty-state" id="emptyState">没有找到匹配的课程，试试更换关键词或切换筛选条件。</p>
+      <div class="grid-2" id="coachList" style="margin-top:1.2rem">
+
+        <article class="card coach-item" data-cat="aim" data-keys="狙击 定枪 预瞄 硬核狙击教学">
+          <div class="tag-row"><span class="tag">枪法</span><span class="tag">入门友好</span></div>
+          <h3>狙击定点与预瞄节奏课</h3>
+          <p>从握鼠稳定性开始，逐步建立固定点位的手感记忆。课程会拆解常见卡角角度的预瞄高度与微调距离，帮助银发玩家减少无效移动。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-likes="128">♥ 有用 <span class="like-count">128</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card coach-item" data-cat="tactic" data-keys="道具 烟雾 闪光 下包 战术">
+          <div class="tag-row"><span class="tag">战术</span><span class="tag">五人协同</span></div>
+          <h3>烟闪配合与下包窗口构建</h3>
+          <p>用三颗道具换取一个安全的下包时间，再以交叉火力守住包点。课程包含常见包点的道具落点演示与失败场景复盘。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-likes="96">♥ 有用 <span class="like-count">96</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card coach-item" data-cat="aim" data-keys="压枪 近距离 补枪 枪法">
+          <div class="tag-row"><span class="tag">枪法</span><span class="tag">近距离</span></div>
+          <h3>近距离压枪与补枪衔接</h3>
+          <p>针对贴脸交火设计短时高频训练，重点解决拉枪过头与开火过早的问题，让补枪位在队友交火后能迅速跟上节奏。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-likes="74">♥ 有用 <span class="like-count">74</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card coach-item" data-cat="mental" data-keys="心态 复盘 沟通 银发开黑战队">
+          <div class="tag-row"><span class="tag">心态</span><span class="tag">团队沟通</span></div>
+          <h3>开黑沟通与逆风回合心态课</h3>
+          <p>把报点压缩成三词以内，明确谁负责最后信息。逆风时如何保住经济、如何喊出有效暂停式的下一回合计划，是这门课的重点。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-likes="112">♥ 有用 <span class="like-count">112</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card coach-item" data-cat="tactic" data-keys="身法 静步 走位 战术">
+          <div class="tag-row"><span class="tag">战术</span><span class="tag">走位</span></div>
+          <h3>静步走位与信息获取路线</h3>
+          <p>学会用最少的脚步声换取最多的地图信息，配合队友形成一前一后的推进节奏，避免整队挤在同一条通道上。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-likes="65">♥ 有用 <span class="like-count">65</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card coach-item" data-cat="mental" data-keys="复盘 录像 训练计划 老年电竞陪练">
+          <div class="tag-row"><span class="tag">心态</span><span class="tag">复盘</span></div>
+          <h3>录像复盘与一周训练计划</h3>
+          <p>用三段式复盘法把一局拆成开局、中段与残局，针对性地安排下一周训练量，兼顾家庭生活与游戏时间。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-likes="88">♥ 有用 <span class="like-count">88</span></button>
+            <button class="mini-btn fav-btn">☆ 收藏</button>
+            <button class="mini-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <span class="eyebrow">最新动态</span>
+      <h2>战队资讯与社区赛事回顾</h2>
+      <p class="lead">老阿姨老太奶奶csgo每月都会组织一次队内对抗赛，每季度举办一次面向社区银发玩家的友好赛。以下是近期动态。</p>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="num">2026-11-28</span>
+          <h3>冬季队内对抗赛收官</h3>
+          <p>三人小图循环赛在周末结束，主狙位与补枪位配合的稳定性明显好于上季度。赛后集中复盘了三次残局决策的差异。</p>
+        </article>
+        <article class="card">
+          <span class="num">2026-11-09</span>
+          <h3>硬核狙击教学公开课加场</h3>
+          <p>应社区反馈增加两场公开课，重点讲解预瞄高度与开镜时机。参与者在课后填写了自我评估，回收问卷超过两百份。</p>
+        </article>
+        <article class="card">
+          <span class="num">2026-10-21</span>
+          <h3>银发友好赛圆满举行</h3>
+          <p>十六支银发队伍参与，赛制采用单局定胜负与双人组队混排，整体节奏舒缓，更多时间留给赛后交流与经验分享。</p>
+        </article>
+      </div>
+      <h3 style="margin-top:2rem">战队发展时间线</h3>
+      <ul class="timeline">
+        <li><strong>2024年3月</strong><p>五名退休玩家在社区语音首次组队，确定以慢节奏配合为训练方向。</p></li>
+        <li><strong>2024年9月</strong><p>老阿姨老太奶奶csgo正式命名，开始组织每周固定的开黑与技术讨论。</p></li>
+        <li><strong>2025年6月</strong><p>推出硬核狙击教学课程，累计带练学员突破一百五十人。</p></li>
+        <li><strong>2026年4月</strong><p>建立分段位陪练机制，形成主狙位、指挥位、补枪位的稳定分工。</p></li>
+        <li><strong>2026年12月</strong><p>启动银发友好赛常态化计划，向更多热爱CS的老年玩家开放报名。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="gear">
+    <div class="wrap">
+      <span class="eyebrow">装备心得</span>
+      <h2>银发玩家的外设与训练环境建议</h2>
+      <p class="lead">装备不是决定手感的关键，但合适的外设能明显减少疲劳。以下建议来自老阿姨老太奶奶csgo队员的长期使用体验，供参考。</p>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>鼠标与握姿</h3>
+          <p>优先选择重量适中、侧键不易误触的款式。手掌较小或手指力量偏弱的玩家，可尝试抓握配合较低灵敏度，减少大幅度拉枪。</p>
+        </article>
+        <article class="card">
+          <h3>显示器与亮度</h3>
+          <p>保持舒适的观看距离，避免过高的对比度设置。建议根据房间光线调整亮度，保证长时间对局时眼睛不易疲劳。</p>
+        </article>
+        <article class="card">
+          <h3>座椅与呼吸节奏</h3>
+          <p>座高以双脚平放、手腕自然下垂为准。连续对局之间安排短暂起身活动，保持呼吸平稳，有助于维持专注与准星稳定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于老阿姨老太奶奶csgo的常见疑问</h2>
+      <div id="faqList" style="margin-top:1.4rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">年龄偏大还能玩CS吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>完全可以。老阿姨老太奶奶csgo的成员平均年龄五十六岁，战队更看重稳定判断与团队配合。通过合适的训练节奏与清晰的沟通方式，银发玩家同样能在对局中获得成就感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以报名硬核狙击教学吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。课程分为入门、进阶与专项三段，入门段会从握鼠、准星摆放和基础走位讲起，不要求任何射击游戏经验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入银发开黑战队？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>填写报名表并完成一次简短的语音沟通，我们会根据你的可上线时间与训练目标安排试练，试练通过后即可加入固定开黑队伍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">队内对抗赛需要交费用吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>队内对抗赛与社区友好赛均为免费参与，课程和一对一陪练会收取基础费用，用于场地与教练安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练会不会影响日常生活？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>训练量按周安排，单次时长可控。我们鼓励成员结合家庭作息安排上线时间，避免长时间连续对局。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入老阿姨老太奶奶csgo，从一次试听开黑开始</h2>
+        <p>无论你是想练出稳定的狙击枪线，还是希望找到一支愿意慢慢配合的队伍，我们都欢迎你来语音间坐坐。留下联系方式，教练会在一个工作日内回复。</p>
+        <button class="btn btn-primary" id="joinBtn">预约试听开黑</button>
+        <button class="btn btn-ghost" id="shareBtn">分享给队友</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>老阿姨老太奶奶csgo</h3>
+      <p>银发战术开黑战队，专注硬核狙击教学、段位陪练与社区赛事，让每一位老年玩家都能在CS里找到并肩的队友。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#intro">战队简介</a></li>
+        <li><a href="#coach">硬核教学</a></li>
+        <li><a href="#news">最新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与说明</h3>
+      <ul>
+        <li>语音频道：#银发开黑厅</li>
+        <li>报名邮箱：join@laoayi-csgo.example.com</li>
+        <li>工作时间：周一至周六 10:00–20:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 老阿姨老太奶奶csgo 银发开黑战队 · 页面内容为品牌展示用途 · 关键词：老阿姨老太奶奶csgo、硬核狙击教学、银发开黑战队</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约试听开黑</h3>
+    <p>请在语音频道留下你的昵称与方便上线的时间段，教练会安排一场三十分钟的基础沟通，先了解你的训练目标，再决定是否加入固定队伍。老阿姨老太奶奶csgo欢迎每一位认真对待游戏的银发玩家。</p>
+    <p id="modalExtra" style="font-size:.86rem;color:#6a7d79"></p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"老阿姨老太奶奶csgo",
+  "alternateName":"老阿姨老太奶奶csgo银发开黑战队",
+  "description":"老阿姨老太奶奶csgo是一支银发战术开黑战队，提供硬核狙击教学、段位陪练与社区赛事。",
+  "url":"https://laoayi-csgo.example.com/",
+  "foundingDate":"2024-09",
+  "email":"join@laoayi-csgo.example.com",
+  "sameAs":["https://laoayi-csgo.example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"老阿姨老太奶奶csgo",
+  "url":"https://laoayi-csgo.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://laoayi-csgo.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"年龄偏大还能玩CS吗？","acceptedAnswer":{"@type":"Answer","text":"完全可以。老阿姨老太奶奶csgo的成员平均年龄五十六岁，战队更看重稳定判断与团队配合。"}},
+    {"@type":"Question","name":"零基础可以报名硬核狙击教学吗？","acceptedAnswer":{"@type":"Answer","text":"可以。课程分为入门、进阶与专项三段，入门段不要求任何射击游戏经验。"}},
+    {"@type":"Question","name":"如何加入银发开黑战队？","acceptedAnswer":{"@type":"Answer","text":"填写报名表并完成一次简短的语音沟通，安排试练通过后即可加入固定开黑队伍。"}},
+    {"@type":"Question","name":"队内对抗赛需要交费用吗？","acceptedAnswer":{"@type":"Answer","text":"队内对抗赛与社区友好赛均为免费参与，课程和一对一陪练收取基础费用。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 课程搜索 + 分类筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.coach-item'));
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = currentFilter === 'all' || item.dataset.cat === currentFilter;
+      var text = (item.textContent + ' ' + (item.dataset.keys||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilters);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var base = parseInt(btn.dataset.likes, 10);
+      var active = btn.classList.toggle('active');
+      countEl.textContent = active ? base + 1 : base;
+      toast(active ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      toast(active ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，快去分享给队友'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); toast('链接已复制，快去分享给队友'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){ shareBtn.addEventListener('click', function(){ copyLink(); }); }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalExtra = document.getElementById('modalExtra');
+  var joinBtn = document.getElementById('joinBtn');
+  joinBtn.addEventListener('click', function(){
+    modalExtra.textContent = '当前时间：2026年12月3日 · 近期试听名额：剩余 6 位。';
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
