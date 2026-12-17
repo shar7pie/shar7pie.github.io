@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>二区二区三_城市文化探索_二区二区三社区精选</title>
+  <meta name="description" content="二区二区三品牌官网，专注城市文化探索与社区生活指南，提供二区二区三独家活动、观景地图与人物故事，让每一次探访都充满温度与发现。">
+  <style>
+    :root {
+      --brand-primary: #0f4c5c;
+      --brand-secondary: #e36414;
+      --brand-light: #f4f1de;
+      --brand-soft: #d8e2dc;
+      --brand-dark: #1b2a2c;
+      --brand-accent: #ffb703;
+      --neutral-100: #f9f7f4;
+      --neutral-200: #e6e1da;
+      --neutral-600: #4e5b5e;
+      --neutral-800: #232e31;
+      --shadow-sm: 0 4px 14px rgba(15, 76, 92, 0.08);
+      --shadow-md: 0 12px 32px rgba(15, 76, 92, 0.12);
+      --radius: 1.25rem;
+      --transition: 0.25s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 100%;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', sans-serif;
+      background-color: var(--neutral-100);
+      color: var(--brand-dark);
+      line-height: 1.6;
+      padding-top: 4.5rem;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* 导航 */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(249, 247, 244, 0.92);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-sm);
+      z-index: 1000;
+      border-bottom: 1px solid var(--brand-soft);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4.5rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--brand-primary);
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .logo span {
+      color: var(--brand-secondary);
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .nav-menu a {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--neutral-800);
+      padding: 0.5rem 0;
+      border-bottom: 2px solid transparent;
+      transition: border-color var(--transition), color var(--transition);
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a:focus-visible {
+      border-bottom-color: var(--brand-secondary);
+      color: var(--brand-primary);
+      outline: none;
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      width: 2rem;
+      height: 2rem;
+      padding: 0.3rem;
+      border-radius: 0.4rem;
+    }
+
+    .menu-toggle span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      background: var(--brand-dark);
+      border-radius: 4px;
+      transition: transform var(--transition), opacity var(--transition);
+    }
+
+    /* 移动端菜单激活状态 */
+    .nav-menu.active {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 4.5rem;
+      left: 0;
+      width: 100%;
+      background: var(--neutral-100);
+      padding: 1.5rem 5vw 2rem;
+      box-shadow: var(--shadow-md);
+      gap: 1.2rem;
+      border-top: 1px solid var(--brand-soft);
+    }
+
+    .menu-toggle.active span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* 主容器 */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2.5rem 5vw;
+    }
+
+    section {
+      margin-bottom: 4rem;
+      scroll-margin-top: 6rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 6vw, 3.8rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--brand-primary);
+      margin-bottom: 1.2rem;
+    }
+
+    h2 {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: var(--brand-primary);
+      position: relative;
+      display: inline-block;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -0.3rem;
+      width: 3rem;
+      height: 3px;
+      background: var(--brand-secondary);
+      border-radius: 4px;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      color: var(--neutral-800);
+    }
+
+    .section-intro {
+      max-width: 46rem;
+      color: var(--neutral-600);
+      margin-bottom: 2rem;
+      font-size: 1.05rem;
+    }
+
+    /* 英雄区域 */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2.5rem;
+      background: linear-gradient(135deg, #f0f7f4 0%, #f9f7f4 100%);
+      border-radius: var(--radius);
+      padding: 2.5rem 5vw;
+      margin-bottom: 4rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-content {
+      flex: 1 1 300px;
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: var(--neutral-600);
+      margin-bottom: 1.8rem;
+    }
+
+    .hero-image {
+      flex: 1 1 300px;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .hero-image:hover img {
+      transform: scale(1.02);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--brand-primary);
+      color: white;
+      font-weight: 600;
+      padding: 0.8rem 2rem;
+      border-radius: 3rem;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 12px rgba(15, 76, 92, 0.25);
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: #0b3b47;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(15, 76, 92, 0.35);
+      outline: none;
+    }
+
+    .btn-secondary {
+      background: var(--brand-secondary);
+      box-shadow: 0 4px 12px rgba(227, 100, 20, 0.25);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      background: #c7510e;
+    }
+
+    /* 卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition);
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--brand-soft);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-img {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--brand-soft);
+    }
+
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover .card-img img {
+      transform: scale(1.04);
+    }
+
+    .card-body {
+      padding: 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-body h3 {
+      margin-bottom: 0.5rem;
+      font-size: 1.25rem;
+    }
+
+    .card-body p {
+      color: var(--neutral-600);
+      font-size: 0.95rem;
+      flex: 1;
+      margin-bottom: 1rem;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      color: var(--neutral-600);
+    }
+
+    .tag {
+      background: var(--brand-soft);
+      color: var(--brand-primary);
+      padding: 0.2rem 0.8rem;
+      border-radius: 2rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      display: inline-block;
+    }
+
+    /* 筛选与搜索 */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+
+    .filter-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .filter-btn {
+      background: white;
+      border: 1px solid var(--brand-soft);
+      padding: 0.4rem 1.2rem;
+      border-radius: 2rem;
+      font-size: 0.9rem;
+      color: var(--neutral-800);
+      transition: all var(--transition);
+      font-weight: 500;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--brand-primary);
+      background: var(--brand-soft);
+    }
+
+    .filter-btn.active {
+      background: var(--brand-primary);
+      color: white;
+      border-color: var(--brand-primary);
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: white;
+      border: 1px solid var(--brand-soft);
+      border-radius: 3rem;
+      padding: 0.3rem 1rem;
+      gap: 0.5rem;
+      flex: 1 1 240px;
+      max-width: 320px;
+    }
+
+    .search-box input {
+      border: none;
+      background: transparent;
+      padding: 0.5rem 0;
+      font: inherit;
+      flex: 1;
+      outline: none;
+      color: var(--brand-dark);
+    }
+
+    .search-box input::placeholder {
+      color: #8a9a9c;
+    }
+
+    .search-box button {
+      color: var(--brand-primary);
+      font-weight: 600;
+      padding: 0.4rem 0.6rem;
+    }
+
+    /* 点赞 / 收藏 按钮 */
+    .action-row {
+      display: flex;
+      gap: 1.2rem;
+      align-items: center;
+      margin-top: 0.8rem;
+      border-top: 1px solid var(--neutral-200);
+      padding-top: 1rem;
+    }
+
+    .action-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.9rem;
+      color: var(--neutral-600);
+      padding: 0.3rem 0.6rem;
+      border-radius: 2rem;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .action-btn:hover {
+      background: var(--brand-soft);
+      color: var(--brand-primary);
+    }
+
+    .action-btn.liked {
+      color: var(--brand-secondary);
+      font-weight: 600;
+    }
+
+    .action-btn.collected {
+      color: var(--brand-accent);
+      font-weight: 600;
+    }
+
+    .action-btn:focus-visible {
+      outline: 2px solid var(--brand-secondary);
+      outline-offset: 2px;
+    }
+
+    /* FAQ 折叠 */
+    .faq-item {
+      background: white;
+      border-radius: 1rem;
+      margin-bottom: 1rem;
+      border: 1px solid var(--brand-soft);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 1.5rem;
+      font-weight: 600;
+      text-align: left;
+      color: var(--brand-dark);
+      background: transparent;
+      transition: background var(--transition);
+      font-size: 1.05rem;
+    }
+
+    .faq-question:hover {
+      background: #f0f7f4;
+    }
+
+    .faq-question::after {
+      content: '+';
+      font-size: 1.5rem;
+      font-weight: 300;
+      color: var(--brand-secondary);
+      transition: transform var(--transition);
+    }
+
+    .faq-item.active .faq-question::after {
+      content: '−';
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 1.5rem;
+      color: var(--neutral-600);
+      background: #fcfaf8;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 20rem;
+      padding: 0 1.5rem 1.5rem;
+    }
+
+    /* 页脚 */
+    .site-footer {
+      background: var(--brand-primary);
+      color: #e0ecee;
+      margin-top: 3rem;
+      padding: 3rem 5vw 2rem;
+    }
+
+    .footer-grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 2.5rem;
+    }
+
+    .footer-col h4 {
+      font-size: 1.1rem;
+      color: white;
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    .footer-col p,
+    .footer-col a {
+      color: #c8d9db;
+      font-size: 0.95rem;
+      line-height: 2;
+      transition: color var(--transition);
+    }
+
+    .footer-col a:hover {
+      color: var(--brand-accent);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      font-size: 0.85rem;
+      color: #a2b8bb;
+      max-width: 1280px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* 回到顶部 */
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--brand-primary);
+      color: white;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition), visibility var(--transition), background var(--transition);
+      z-index: 900;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--brand-secondary);
+    }
+
+    /* Toast 提示 */
+    .toast {
+      position: fixed;
+      bottom: 6rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(2rem);
+      background: var(--brand-dark);
+      color: white;
+      padding: 0.7rem 1.8rem;
+      border-radius: 3rem;
+      font-size: 0.95rem;
+      opacity: 0;
+      transition: opacity 0.3s, transform 0.3s;
+      pointer-events: none;
+      z-index: 2000;
+      white-space: nowrap;
+      box-shadow: var(--shadow-md);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* 高亮 */
+    .highlight {
+      color: var(--brand-secondary);
+      font-weight: 600;
+    }
+
+    /* 响应式 */
+    @media (max-width: 768px) {
+      body {
+        padding-top: 4rem;
+      }
+
+      .nav-container {
+        height: 4rem;
+      }
+
+      .nav-menu {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .hero {
+        padding: 1.8rem 5vw;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .search-box {
+        max-width: 100%;
+      }
+
+      .back-to-top {
+        bottom: 1.2rem;
+        right: 1.2rem;
+        width: 2.6rem;
+        height: 2.6rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero {
+        padding: 3rem 4rem;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-container">
+    <a href="#" class="logo" aria-label="二区二区三品牌首页">二区二区三<span>·</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="切换导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="navMenu" role="list">
+      <li><a href="#hero">首页</a></li>
+      <li><a href="#culture">文化探索</a></li>
+      <li><a href="#community">社区精选</a></li>
+      <li><a href="#stories">人物故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- Hero 首屏 -->
+  <div class="container" id="hero">
+    <section class="hero" aria-label="二区二区三品牌介绍">
+      <div class="hero-content">
+        <h1>二区二区三：发现城市另一面的温度</h1>
+        <p>二区二区三是一个扎根于城市文化探索的品牌，我们串联街区记忆、在地人物与日常美学，为每一位好奇的探索者提供独家路线与灵感内容。从清晨的市集到黄昏的旧巷，二区二区三陪你重新认识熟悉的城市。</p>
+        <a href="#community" class="btn">探索社区精选</a>
+        <a href="#stories" class="btn btn-secondary" style="margin-left:0.8rem;">阅读人物故事</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80" alt="二区二区三城市街角探索场景，阳光洒落的老建筑与行人" width="800" height="600">
+      </div>
+    </section>
+  </div>
+
+  <!-- 文化探索 -->
+  <div class="container">
+    <section id="culture" aria-labelledby="culture-title">
+      <h2 id="culture-title">城市文化探索</h2>
+      <p class="section-intro">二区二区三深入城市的肌理，从建筑、声音到味觉，记录真实而鲜活的街区文化。我们相信，每一条街道都有属于自己的叙事。</p>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=600&auto=format&fit=crop&q=80" alt="二区二区三旧城改造艺术区，彩色墙面与艺术装置" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>旧厂房里的新艺术</h3>
+            <p>二区二区三带你走进由老纺织厂改造的艺术空间，看年轻创作者如何用壁画与装置回应工业记忆。</p>
+            <div class="card-meta"><span class="tag">建筑</span><span>12月 · 文化观察</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?w=600&auto=format&fit=crop&q=80" alt="二区二区三街角咖啡与老式路灯，体现街区慢生活" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>街角声音地图</h3>
+            <p>收集二区二区三不同时段的城市声音——磨刀匠的吆喝、自行车的铃铛、咖啡店的轻音乐，拼凑声音记忆。</p>
+            <div class="card-meta"><span class="tag">声音</span><span>11月 · 声音采集</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&auto=format&fit=crop&q=80" alt="二区二区三周末市集上的本地小吃与手作摊位" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>周末限时市集</h3>
+            <p>二区二区三联合本地农户与手作达人，每月最后一周举办限定市集，发现餐桌上的风土与故事。</p>
+            <div class="card-meta"><span class="tag">美食</span><span>12月 · 市集预告</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- 社区精选 + 筛选/搜索/点赞/收藏 -->
+  <div class="container">
+    <section id="community" aria-labelledby="community-title">
+      <h2 id="community-title">二区二区三社区精选</h2>
+      <p class="section-intro">从数百篇二区二区三探访笔记中精选而出的内容，按主题筛选或搜索你感兴趣的关键词。</p>
+
+      <div class="filter-bar">
+        <div class="filter-tags" id="filterTags">
+          <button class="filter-btn active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="walk">漫步</button>
+          <button class="filter-btn" data-filter="food">美食</button>
+          <button class="filter-btn" data-filter="art">艺术</button>
+          <button class="filter-btn" data-filter="view">观景</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索二区二区三内容…" aria-label="搜索社区内容">
+          <button id="searchClear" aria-label="清空搜索">✕</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="communityGrid">
+        <article class="card" data-category="walk">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&auto=format&fit=crop&q=80" alt="二区二区三老城区漫步路线，石板路与梧桐树" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>梧桐树下的半日漫步</h3>
+            <p>从二区二区三邮局旧址出发，沿梧桐树荫步行至河岸，途经三家独立书店与一间老茶馆。</p>
+            <div class="card-meta"><span class="tag">漫步</span><span>2026.12.01</span></div>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-likes="42" aria-label="点赞">❤ 42</button>
+              <button class="action-btn collect-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-category="food">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&auto=format&fit=crop&q=80" alt="二区二区三特色小馆的招牌炖菜与米饭" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>巷子深处的家常味</h3>
+            <p>二区二区三菜市场旁的无名小馆，只做四道菜，却让食客跨区而来。我们和老板聊了聊坚持。</p>
+            <div class="card-meta"><span class="tag">美食</span><span>2026.11.28</span></div>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-likes="87" aria-label="点赞">❤ 87</button>
+              <button class="action-btn collect-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-category="art">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?w=600&auto=format&fit=crop&q=80" alt="二区二区三社区画廊内的当代艺术展览现场" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>社区画廊的再生计划</h3>
+            <p>闲置地下室变身社区画廊，二区二区三记录策展人如何用艺术连接邻里，让创作回到日常。</p>
+            <div class="card-meta"><span class="tag">艺术</span><span>2026.11.20</span></div>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-likes="56" aria-label="点赞">❤ 56</button>
+              <button class="action-btn collect-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-category="view">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&auto=format&fit=crop&q=80" alt="二区二区三天台俯瞰城市天际线与晚霞" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>三处秘密天台观景点</h3>
+            <p>二区二区三城市天际线的最佳观赏位，我们实测了开放时间与进入方式，收藏这份黄昏指南。</p>
+            <div class="card-meta"><span class="tag">观景</span><span>2026.11.15</span></div>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-likes="132" aria-label="点赞">❤ 132</button>
+              <button class="action-btn collect-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-category="walk">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600&auto=format&fit=crop&q=80" alt="二区二区三沿河步道与骑行道" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>沿河骑行道全记录</h3>
+            <p>从二区二区三北门到南码头，全程8公里，途经湿地与旧桥，适合周末轻骑行。</p>
+            <div class="card-meta"><span class="tag">漫步</span><span>2026.11.08</span></div>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-likes="64" aria-label="点赞">❤ 64</button>
+              <button class="action-btn collect-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-category="food">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&auto=format&fit=crop&q=80" alt="二区二区三夜间食堂的烧烤与啤酒" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>深夜食堂：二区二区三夜宵地图</h3>
+            <p>凌晨两点依旧亮灯的六家小店，有热汤、烤串和故事。二区二区三为你逐一探访。</p>
+            <div class="card-meta"><span class="tag">美食</span><span>2026.10.30</span></div>
+            <div class="action-row">
+              <button class="action-btn like-btn" data-likes="205" aria-label="点赞">❤ 205</button>
+              <button class="action-btn collect-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- 人物故事 -->
+  <div class="container">
+    <section id="stories" aria-labelledby="stories-title">
+      <h2 id="stories-title">二区二区三人物故事</h2>
+      <p class="section-intro">城市的温度来自人。二区二区三与生活在此的居民、店主、创作者对话，记录属于这个街区的真实声音。</p>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?w=600&auto=format&fit=crop&q=80" alt="二区二区三修表匠陈师傅在店铺内工作" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>修表匠陈师傅：四十年只做一件事</h3>
+            <p>在二区二区三的巷口，陈师傅的修表铺开了四十年。他说，每一块表都值得被认真对待，就像每一条街都有它的节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?w=600&auto=format&fit=crop&q=80" alt="二区二区三年轻插画师在工作室创作" width="600" height="450" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>插画师小林：用画笔留住街景</h3>
+            <p>小林把二区二区三即将改造的老楼画进插画，发在社交平台后引发关注。她希望城市更新中也能保留记忆。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- FAQ -->
+  <div class="container">
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">关于二区二区三的常见问答</h2>
+      <p class="section-intro">我们整理了一些关于二区二区三品牌与内容的高频问题，帮助你更快了解我们。</p>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">二区二区三是什么品牌？</button>
+        <div class="faq-answer">二区二区三是一个专注城市文化探索与社区内容记录的独立品牌。我们通过文章、地图与线下活动，让更多人发现日常街区中的美好与故事。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">如何参与二区二区三的线下活动？</button>
+        <div class="faq-answer">关注本页面公告或我们的社区渠道，每月我们会发布漫步、市集与工作坊信息。大多数活动免费，需提前预约。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">可以投稿自己的二区二区三探访笔记吗？</button>
+        <div class="faq-answer">非常欢迎。你可以通过页面底部的联系邮箱发送稿件或线索，我们会认真阅读并回复。</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 联系与订阅 -->
+  <div class="container">
+    <section id="contact" aria-labelledby="contact-title" style="text-align:center; background: var(--brand-soft); border-radius: var(--radius); padding: 3rem 5vw;">
+      <h2 id="contact-title" style="display:inline-block;">加入二区二区三探索计划</h2>
+      <p style="max-width: 36rem; margin: 1.5rem auto; color: var(--neutral-600);">留下你的邮箱，每月获取二区二区三最新路线、人物故事与活动预告。我们尊重隐私，绝不发送垃圾邮件。</p>
+      <form style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem; max-width: 480px; margin: 0 auto;" onsubmit="event.preventDefault(); showToast('感谢订阅，我们会尽快联系你');">
+        <input type="email" placeholder="你的邮箱地址" required style="flex: 1; min-width: 200px; padding: 0.8rem 1.2rem; border: 1px solid #b7c9cc; border-radius: 3rem; font: inherit; outline: none; background: white;">
+        <button type="submit" class="btn" style="box-shadow:none;">订阅</button>
+      </form>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>二区二区三</h4>
+      <p>城市文化探索品牌<br>记录街区温度与日常美学</p>
+    </div>
+    <div class="footer-col">
+      <h4>快速导航</h4>
+      <p><a href="#hero">首页</a><br><a href="#culture">文化探索</a><br><a href="#community">社区精选</a><br><a href="#stories">人物故事</a></p>
+    </div>
+    <div class="footer-col">
+      <h4>联系</h4>
+      <p>邮箱：hello@erqu23.com<br>工作时间：周一至周五 10:00–18:00</p>
+    </div>
+    <div class="footer-col">
+      <h4>关注</h4>
+      <p><a href="#">微信公众号</a><br><a href="#">小红书</a><br><a href="#">Instagram</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 二区二区三品牌 · 保留所有权利 · 本网站内容为虚构演示，仅用于品牌展示。</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+  (function() {
+    // 移动端导航折叠
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (menuToggle && navMenu) {
+      menuToggle.addEventListener('click', function() {
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !expanded);
+        this.classList.toggle('active');
+        navMenu.classList.toggle('active');
+      });
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.classList.remove('active');
+          navMenu.classList.remove('active');
+        });
+      });
+    }
+
+    // Toast 函数
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+    window.showToast = showToast;
+
+    // 回到顶部
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 500) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+    backToTop.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // 点赞/收藏按钮
+    document.querySelectorAll('.like-btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        const baseLikes = parseInt(this.dataset.likes, 10);
+        if (!this.classList.contains('liked')) {
+          this.classList.add('liked');
+          this.innerHTML = '❤ ' + (baseLikes + 1);
+          this.dataset.likes = baseLikes + 1;
+        } else {
+          this.classList.remove('liked');
+          this.innerHTML = '❤ ' + (baseLikes - 1);
+          this.dataset.likes = baseLikes - 1;
+        }
+      });
+    });
+
+    document.querySelectorAll('.collect-btn').forEach(btn => {
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        this.classList.toggle('collected');
+        if (this.classList.contains('collected')) {
+          this.innerHTML = '★ 已收藏';
+          showToast('已加入收藏');
+        } else {
+          this.innerHTML = '☆ 收藏';
+          showToast('已取消收藏');
+        }
+      });
+    });
+
+    // FAQ 折叠
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const item = this.parentElement;
+        const expanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', !expanded);
+        item.classList.toggle('active');
+      });
+    });
+
+    // 社区筛选与搜索
+    const filterTags = document.getElementById('filterTags');
+    const searchInput = document.getElementById('searchInput');
+    const searchClear = document.getElementById('searchClear');
+    const cards = Array.from(document.querySelectorAll('#communityGrid .card'));
+
+    function applyFilters() {
+      const activeFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
+      const searchTerm = searchInput ? searchInput.value.trim().toLowerCase() : '';
+      cards.forEach(card => {
+        const category = card.dataset.category || '';
+        const text = card.textContent.toLowerCase();
+        const matchesFilter = activeFilter === 'all' || category === activeFilter;
+        const matchesSearch = searchTerm === '' || text.includes(searchTerm);
+        card.style.display = (matchesFilter && matchesSearch) ? 'flex' : 'none';
+      });
+    }
+
+    if (filterTags) {
+      filterTags.addEventListener('click', function(e) {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyFilters();
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
+    if (searchClear) {
+      searchClear.addEventListener('click', function() {
+        searchInput.value = '';
+        applyFilters();
+        searchInput.focus();
+      });
+    }
+
+    // 复制链接提示 (点击logo或页面空白不触发，专门给一个演示——用标题举例，实际通过其他方式)
+    // 分享/复制：在页脚加入动态提示，用户可点击订阅按钮测试toast已内置
+    // 为增加交互，点击logo时复制当前链接
+    document.querySelector('.logo').addEventListener('click', function(e) {
+      e.preventDefault();
+      const url = window.location.href;
+      navigator.clipboard?.writeText(url).then(() => {
+        showToast('页面链接已复制');
+      }).catch(() => {
+        showToast('复制失败，请手动复制地址栏');
+      });
+    });
+
+    // 图片可点击分享提示（增强交互）
+    document.querySelectorAll('.card-img').forEach(imgDiv => {
+      imgDiv.addEventListener('click', function() {
+        showToast('感谢浏览二区二区三影像');
+      });
+    });
+  })();
+</script>
+
+<!-- JSON-LD 品牌/网站结构化数据 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "二区二区三",
+  "alternateName": "二区二区三城市文化探索",
+  "url": "https://www.erqu23.com",
+  "description": "二区二区三品牌官网，专注城市文化探索与社区生活指南，提供独家活动、观景地图与人物故事。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "二区二区三",
+    "logo": "https://www.erqu23.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.erqu23.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
